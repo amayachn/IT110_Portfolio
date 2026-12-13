@@ -2,6 +2,10 @@
 
 A personal portfolio website showcasing my background, academic projects, certifications, and technical skills as an aspiring IT professional.
 
+## Live Website
+
+Visit my portfolio: [Jamaya Reyes – Personal Portfolio] https://it110-portfolio-flame.vercel.app
+
 ## About the Project
 
 This portfolio was created as part of my IT110 academic project. It serves as a personal space to present my learning journey, projects, and interests in information technology.
